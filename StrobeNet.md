@@ -11,8 +11,6 @@ Static Methods
 | --- | --- | --- | 
 | `void` | KeccakF1600(`Byte[]&` a, `Int32` nr) |  | 
 | `void` | KeccakF1600(`UInt64[]&` a, `Int32` nr) |  | 
-| `UInt64[]` | TransformArray(`Byte[]` input) |  | 
-| `Byte[]` | TransformArrayBack(`UInt64[]` input) |  | 
 
 
 ## `Strobe`
@@ -22,13 +20,6 @@ public class StrobeNet.Strobe
     : ICloneable
 
 ```
-
-Properties
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `UInt64[]` | GetUint64State | Get current state | 
-
 
 Methods
 
