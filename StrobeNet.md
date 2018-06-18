@@ -9,8 +9,8 @@ Static Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | KeccakF1600(`Byte[]&` a, `Int32` nr) |  | 
-| `void` | KeccakF1600(`UInt64[]&` a, `Int32` nr) |  | 
+| `void` | KeccakF1600(`Byte[]&` a, `Int32` nr) | Perform KeccakF1600 permutation | 
+| `void` | KeccakF1600(`UInt64[]&` a, `Int32` nr) | Perform KeccakF1600 permutation | 
 
 
 ## `Strobe`
@@ -29,7 +29,7 @@ Methods
 | `Object` | Clone() | Get clone of curent object | 
 | `String` | DebugPrintState() | Print current state | 
 | `void` | Key(`Byte[]` key) | Insert a key into the state  Provides forward secrecy. | 
-| `Byte[]` | Operate(`Boolean` meta, `String` operation, `Byte[]` dataConst, `Int32` length, `Boolean` more) | Operate runs an operation (see OperationMap for a list of operations).  For operations that only require a length, provide the length via the  length argument with an empty slice []byte{}. For other operations provide  a zero length.  Result is always retrieved through the return value. For boolean results,  check that the first index is 0 for true, 1 for false. | 
+| `Byte[]` | Operate(`Boolean` meta, `Operation` operation, `Byte[]` dataConst, `Int32` length, `Boolean` more) | Operate runs an operation  For operations that only require a length, provide the length via the  length argument. For other operations provide a zero length.  Result is always retrieved through the return value. For boolean results,  check that the first index is 0 for true, 1 for false. | 
 | `Byte[]` | Prf(`Int32` outputLen) | PRF provides a hash of all previous operations  It can also be used to generate random numbers, it is forward secure. | 
 | `void` | Ratchet(`Int32` length) | Introduce forward secrecy in a protocol. | 
 | `Boolean` | RecvAead(`Byte[]` ciphertext, `Byte[]` ad, `Byte[]&` plaintext) | Decrypt data and authenticate additional data  It is similar to AES-GCM. | 
