@@ -1,5 +1,6 @@
 ## `Keccak`
 
+Implementation of KeccakF1600 permutation
 ```csharp
 public static class StrobeNet.Keccak
 
@@ -15,6 +16,7 @@ Static Methods
 
 ## `Strobe`
 
+Strobe instance
 ```csharp
 public class StrobeNet.Strobe
     : ICloneable
@@ -33,8 +35,8 @@ Methods
 | `Byte[]` | Prf(`Int32` outputLen) | PRF provides a hash of all previous operations  It can also be used to generate random numbers, it is forward secure. | 
 | `void` | Ratchet(`Int32` length) | Introduce forward secrecy in a protocol. | 
 | `Boolean` | RecvAead(`Byte[]` ciphertext, `Byte[]` ad, `Byte[]&` plaintext) | Decrypt data and authenticate additional data  It is similar to AES-GCM. | 
-| `Byte[]` | RecvEncUnauthenticated(`Boolean` meta, `Byte[]` ciphertext) | Recv_ENC_unauthenticated is used to decrypt some received ciphertext.  it should be followed by Recv_MAC in order to protect its integrity  `meta` is used for decrypting framing data. | 
-| `Boolean` | RecvMac(`Boolean` meta, `Byte[]` mac) | Recv_MAC allows you to verify a received authentication tag. | 
+| `Byte[]` | RecvEncUnauthenticated(`Boolean` meta, `Byte[]` ciphertext) | Decrypt some received ciphertext.  it should be followed by Recv_MAC in order to protect its integrity | 
+| `Boolean` | RecvMac(`Boolean` meta, `Byte[]` mac) | Allows you to verify a received authentication tag. | 
 | `Byte[]` | SendAead(`Byte[]` plaintext, `Byte[]` ad) | Encrypt data and authenticate additional data | 
 | `Byte[]` | SendClr(`Boolean` meta, `Byte[]` cleartext) | Send data in cleartext | 
 | `Byte[]` | SendEncUnauthenticated(`Boolean` meta, `Byte[]` plaintext) | Encrypt plaintext.  Should be followed by Send_MAC in order to protect its integrity | 
