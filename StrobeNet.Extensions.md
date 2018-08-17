@@ -1,5 +1,6 @@
 ## `Extensions`
 
+Array convert extensions
 ```csharp
 public static class StrobeNet.Extensions.Extensions
 

@@ -1,6 +1,6 @@
 ## `Operation`
 
-Strobe operation type
+Srobe operation
 ```csharp
 public enum StrobeNet.Enums.Operation
     : Enum, IComparable, IFormattable, IConvertible
@@ -11,15 +11,15 @@ Enum
 
 | Value | Name | Summary | 
 | --- | --- | --- | 
-| `0` | Ad | Authenticate Additional Data | 
-| `1` | Key | Insert a key into the state | 
-| `2` | Prf | Hash current state | 
-| `3` | SendClr | Send data in cleartext | 
-| `4` | RecvClr | Receive data in cleartext | 
-| `5` | SendEnc | Encrypt plaintext | 
-| `6` | RecvEnc | Decrypt some received ciphertext | 
-| `7` | SendMac | Produce an authentication tag | 
-| `8` | RecvMac | Verify a received authentication tag | 
-| `9` | Ratchet | Introduce forward secrecy in a protocol. | 
+| `0` | Ad | AD operation | 
+| `1` | Key | Key operation | 
+| `2` | Prf | PRF operation | 
+| `3` | SendClr | Send cleartext operation | 
+| `4` | RecvClr | Receive cleartext operation | 
+| `5` | SendEnc | Send encrypted operation | 
+| `6` | RecvEnc | Receive encrepted operation | 
+| `7` | SendMac | Send MAC operation | 
+| `8` | RecvMac | Receive MAC operation | 
+| `9` | Ratchet | Ratchet (rekey) operation | 
 
 
