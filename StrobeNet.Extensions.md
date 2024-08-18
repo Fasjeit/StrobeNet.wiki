@@ -12,5 +12,7 @@ Static Methods
 | --- | --- | --- | 
 | `Byte[]` | ToByteArray(this `String` hex) | Converts hex string to byte array | 
 | `String` | ToHexString(this `Byte[]` array) | Convers byte array to hex string | 
+| `String` | ToHexString(this `Span<Byte>` array) | Convers byte array to hex string | 
+| `Span<Byte>` | ToSpan(this `String` hex) | Converts hex string to `System.Span`1` | 
 
 
